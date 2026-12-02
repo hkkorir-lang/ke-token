@@ -9,7 +9,7 @@ A capped, pausable, burnable **ERC-20 token** with **gasless approvals (EIP-2612
 reference implementation: small attack surface, explicit trust assumptions, and a test suite
 that covers the failure modes, not just the happy path.
 
-> **Live on Sepolia:** `<contract address>` ([Etherscan](https://sepolia.etherscan.io/address/<contract address>#code)) — _fill in after deploying_
+> **Live on Sepolia:** `0x11fc8923b588802b2AA8810e544e668368c06DD4` ([Etherscan](https://sepolia.etherscan.io/address/0x11fc8923b588802b2AA8810e544e668368c06DD4#code)) — 
 
 ## Features
 

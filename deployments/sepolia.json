@@ -1,0 +1,12 @@
+{
+  "network": "sepolia",
+  "address": "0x11fc8923b588802b2AA8810e544e668368c06DD4",
+  "txHash": "0xbeb497eb083ea8e0843b1e73341fffc9dc51e097a47b1b3715a962acb16d9f66",
+  "constructorArgs": [
+    "0x9702238e98EcCEe72659a2d489ff81d4578b1426",
+    "0x9702238e98EcCEe72659a2d489ff81d4578b1426",
+    "100000000000000000000000000",
+    259200
+  ],
+  "deployedAt": "2026-12-02T12:04:01.111Z"
+}
